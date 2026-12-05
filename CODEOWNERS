@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @sashminea
+/src/backend/database.py      @sashminea
+/src/backend/routers/auth.py  @sashminea
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @sashminea
